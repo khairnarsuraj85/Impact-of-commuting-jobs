@@ -1,0 +1,81 @@
+# =========================
+# Miscellaneous
+# =========================
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code settings (optional to ignore)
+#.vscode/
+
+# =========================
+# Flutter / Dart / Pub
+# =========================
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication
+app.*.symbols
+
+# Obfuscation
+app.*.map.json
+
+# Android build output
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# =========================
+# Firebase Config (Sensitive)
+# =========================
+# Android Firebase config
+android/app/google-services.json
+
+# iOS Firebase config
+ios/Runner/GoogleService-Info.plist
+
+# macOS Firebase config (if used)
+macos/Runner/GoogleService-Info.plist
+
+# Web Firebase config (if stored in env)
+lib/firebase_options.dart
+
+# =========================
+# API Keys & Environment Variables
+# =========================
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.p12
+*.key
+*.crt
+secrets.json
+keys.json
+
+# =========================
+# Generated files
+# =========================
+*.g.dart
